@@ -1,0 +1,11 @@
+{
+  "name": "mi-crm",
+  "version": "1.0.0",
+  "description": "Página de bienvenida de mi CRM",
+  "scripts": {
+    "start": "serve . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
